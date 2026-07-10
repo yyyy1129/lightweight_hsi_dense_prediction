@@ -29,6 +29,30 @@ Default paper configuration:
 - HyKo2 input: `15 x 254 x 510`, `11` classes
 - HSI-Drive input: `25 x 216 x 409`, `10` classes
 
+## Paper Figures
+
+### Network Overview
+
+![Network overview](assets/figures/network_overview.png)
+
+### Encoder-Decoder Layout
+
+![Encoder-decoder layout](assets/figures/encoder_decoder_layout.png)
+
+### Main Modules
+
+![CoordSK block](assets/figures/coordsk_block.png)
+
+![DecoderFuse module](assets/figures/decoder_fuse.png)
+
+### Experimental Results
+
+![Accuracy-efficiency trade-offs](assets/figures/accuracy_efficiency_tradeoffs.png)
+
+![Stem bin-count ablation curves](assets/figures/stem_bin_ablation_curves.png)
+
+![Validation Jaccard convergence](assets/figures/validation_jaccard_convergence.png)
+
 ## Installation
 
 ```bash
