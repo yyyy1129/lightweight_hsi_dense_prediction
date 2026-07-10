@@ -1,0 +1,13 @@
+dataset: hyko2
+in_channels: 15
+num_classes: 11
+input_size: [254, 510]
+model:
+  width: 32
+  bins: 12
+training:
+  epochs: 500
+  batch_size: 2
+  optimizer: AdamW
+  learning_rate: 0.001
+  loss: cross_entropy

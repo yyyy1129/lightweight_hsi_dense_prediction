@@ -1,0 +1,13 @@
+dataset: hsidrive
+in_channels: 25
+num_classes: 10
+input_size: [216, 409]
+model:
+  width: 32
+  bins: 12
+training:
+  epochs: 300
+  batch_size: 2
+  optimizer: AdamW
+  learning_rate: 0.001
+  loss: cross_entropy
